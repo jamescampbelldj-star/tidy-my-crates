@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """STEP 1 — READ-ONLY survey of the Lexicon library. Writes <work>/library.json and <work>/survey.txt.
 Usage: python3 -I survey.py [--work tidy-work]"""
+import sys
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import argparse, collections, json, os, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import lexapi
@@ -21,7 +23,7 @@ for node, path in lexapi.walk(lexapi.playlist_tree()):
 for t in tracks:
     t["inPlaylist"] = t["id"] in in_pl
     t["onDisk"] = os.path.exists(t["location"]) if t.get("location") else False
-json.dump(tracks, open(work / "library.json", "w"))
+json.dump(tracks, open(work / "library.json", "w", encoding="utf-8"))
 
 def pct(n): return f"{n} ({100*n/len(tracks):.0f}%)"
 g = collections.Counter((t.get("genre") or "").strip() for t in tracks)
@@ -40,5 +42,5 @@ lines = [
     f"Distinct genre spellings: {len(g)}  (e.g. 'Hip-Hop', 'hip hop', 'Hip Hop/Rap' all count separately)",
     "", "Top 40 genre spellings:"] + [f"  {n:6d}  {k or '(blank)'}" for k, n in g.most_common(40)] + \
     ["", "Tracks by decade (by year tag):"] + [f"  {d or 'unknown':>8}  {n}" for d, n in sorted(dec.items())]
-open(work / "survey.txt", "w").write("\n".join(lines))
+open(work / "survey.txt", "w", encoding="utf-8").write("\n".join(lines))
 print("\n".join(lines))

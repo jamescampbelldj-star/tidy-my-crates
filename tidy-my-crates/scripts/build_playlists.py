@@ -5,6 +5,8 @@ Reads <work>/proposals.csv and <work>/config.json. Remembers what it made in <wo
   python3 -I build_playlists.py --apply
   python3 -I build_playlists.py --undo     # deletes only the playlists/folder this script made
 config.json keys: styles, decade_styles, min_playlist (default 25), split_clean (bool), remix_separate (bool)"""
+import sys
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import argparse, collections, csv, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import lexapi
@@ -14,10 +16,10 @@ ap.add_argument("--folder", default="Tidy Genres"); ap.add_argument("--apply", a
 a = ap.parse_args(); work = pathlib.Path(a.work); undo = work / "undo-playlists.json"
 TOP = a.folder
 if a.undo:
-    ids = json.load(open(undo))["ids"]
+    ids = json.load(open(undo, encoding="utf-8"))["ids"]
     lexapi.call("DELETE", "/playlists", {"ids": ids}); undo.unlink(); print(f"removed {len(ids)} playlists/folders"); sys.exit()
 
-cfg = json.load(open(work / "config.json")) if (work / "config.json").exists() else {}
+cfg = json.load(open(work / "config.json", encoding="utf-8-sig")) if (work / "config.json").exists() else {}
 MIN = cfg.get("min_playlist", 25); split_clean = cfg.get("split_clean", False); remix_sep = cfg.get("remix_separate", False)
 rows = list(csv.DictReader(open(work / "proposals.csv", encoding="utf-8")))
 DEC_ORDER = ["50s", "60s", "70s", "80s", "90s", "2000s", "2010s", "2020s"]
@@ -53,7 +55,7 @@ if undo.exists(): sys.exit("Already built once. Run --undo first if you want to 
 made = []
 def mk(name, typ, parent):
     pid = lexapi.call("POST", "/playlist", {"name": name, "type": typ, "parentId": parent})["data"]["id"]
-    made.append(pid); json.dump({"ids": made}, open(undo, "w")); return pid
+    made.append(pid); json.dump({"ids": made}, open(undo, "w", encoding="utf-8")); return pid
 top = mk(TOP, "1", lexapi.root_id()); folders = {}
 for fo, nm, lst in plan:
     if fo not in folders: folders[fo] = mk(fo, "1", top)

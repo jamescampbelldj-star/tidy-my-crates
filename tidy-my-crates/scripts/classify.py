@@ -3,14 +3,16 @@
 <work>/unresolved-artists.csv (for Claude to judge), and <work>/proposal-summary.txt.
 Reads <work>/config.json (written after the interview) and optional <work>/artist-styles.csv (artist,style).
 Usage: python3 -I classify.py [--work tidy-work]"""
-import argparse, collections, csv, json, pathlib, re
+import sys
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+import argparse, collections, csv, json, pathlib, re, unicodedata
 
 HERE = pathlib.Path(__file__).resolve().parent
 ap = argparse.ArgumentParser(); ap.add_argument("--work", default="tidy-work"); a = ap.parse_args()
 work = pathlib.Path(a.work)
-tracks = json.load(open(work / "library.json"))
-catalog = json.load(open(HERE.parent / "references/styles.json"))["styles"]
-cfg = json.load(open(work / "config.json")) if (work / "config.json").exists() else {}
+tracks = json.load(open(work / "library.json", encoding="utf-8"))
+catalog = json.load(open(HERE.parent / "references/styles.json", encoding="utf-8"))["styles"]
+cfg = json.load(open(work / "config.json", encoding="utf-8-sig")) if (work / "config.json").exists() else {}
 active = cfg.get("styles") or [s["name"] for s in catalog]
 catalog = [s for s in catalog if s["name"] in active]
 decade_styles = set(cfg.get("decade_styles", [s["name"] for s in catalog if s["decade"]]))
@@ -25,7 +27,16 @@ def kw_re(s):
     return re.compile(r"(?<![a-z0-9])(" + "|".join(re.escape(k) for k in s["keywords"]) + r")(?![a-z0-9])")
 rules = [(s["name"], kw_re(s)) for s in catalog]
 
+def fold(t):   # "Reggaetón" / "Électro" match the plain keywords "reggaeton" / "electro"
+    out, base = [], ""   # strip accents from Latin letters only (Japanese/Korean/Cyrillic marks are kept)
+    for c in unicodedata.normalize("NFD", t or ""):
+        if unicodedata.combining(c) and base and base < "\u0250": continue
+        out.append(c)
+        if not unicodedata.combining(c): base = c
+    return unicodedata.normalize("NFC", "".join(out))
+
 def by_genre(text):
+    text = fold(text)
     parts = [p.strip().lower() for p in re.split(r"[;,/|]+(?!\s*r)", text or "") if p.strip()] or []
     for p in parts + [(text or "").lower()]:
         for name, rx in rules:
@@ -33,13 +44,13 @@ def by_genre(text):
     return ""
 
 def lead_artist(a):
-    a = (a or "").lower()
+    a = fold(a).lower()
     return re.split(r"\s+(?:feat\.?|ft\.?|featuring|x|&|vs\.?|and|with)\s+|,|;", a)[0].strip()
 
 curated = {}
 if (work / "artist-styles.csv").exists():
-    for r in csv.reader(open(work / "artist-styles.csv", encoding="utf-8")):
-        if len(r) >= 2 and r[1] in {s["name"] for s in catalog}: curated[r[0].strip().lower()] = r[1].strip()
+    for r in csv.reader(open(work / "artist-styles.csv", encoding="utf-8-sig")):
+        if len(r) >= 2 and r[1].strip() in {s["name"] for s in catalog}: curated[fold(r[0].strip()).lower()] = r[1].strip()
 
 rows = []
 for t in tracks:
@@ -84,4 +95,4 @@ c = collections.Counter(r["style"] or "(needs sorting)" for r in rows)
 lines = [f"Tracks: {len(rows)}", "", "By style:"] + [f"  {n:6d}  {k}" for k, n in c.most_common()] + \
         ["", "By source: " + str(dict(collections.Counter(r["source"] or "none" for r in rows))),
          f"Unresolved artists (Claude can judge these): {len(un)}  -> {work/'unresolved-artists.csv'}"]
-open(work / "proposal-summary.txt", "w").write("\n".join(lines)); print("\n".join(lines))
+open(work / "proposal-summary.txt", "w", encoding="utf-8").write("\n".join(lines)); print("\n".join(lines))

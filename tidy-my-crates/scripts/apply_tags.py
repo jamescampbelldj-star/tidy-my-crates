@@ -7,6 +7,8 @@ Remembers every track's ORIGINAL tag list in <work>/undo-tags.json so --undo res
   python3 -I apply_tags.py --apply         # everything
   python3 -I apply_tags.py --undo
 """
+import sys
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import argparse, collections, csv, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import lexapi
@@ -22,7 +24,7 @@ def categories():
     return {c["label"]: c for c in lexapi.call("GET", "/tags")["data"]["categories"]}
 
 if a.undo:
-    u = json.load(open(undo_path))
+    u = json.load(open(undo_path, encoding="utf-8"))
     for tid, orig in u["original"].items():
         lexapi.call("PATCH", "/track", {"id": int(tid), "edits": {"tags": orig}})
     for cid in u.get("created_categories", []):   # only categories THIS tool created
@@ -47,13 +49,13 @@ for (c, l), n in sorted(need.items())[:60]: print(f"  {c}: {l}  x{n}")
 if not a.apply:
     print("\nDRY RUN — nothing was changed. Add --apply to write (back up Lexicon first)."); sys.exit()
 
-prev = json.load(open(undo_path)) if undo_path.exists() else {}
+prev = json.load(open(undo_path, encoding="utf-8")) if undo_path.exists() else {}
 original, created = prev.get("original", {}), prev.get("created_categories", [])
 cats = categories()
 for c in CATS:
     if c not in cats and any(k[0] == c for k in need):
         created.append(lexapi.call("POST", "/tag-category", {"label": c})["id"])
-json.dump({"original": original, "created_categories": created}, open(undo_path, "w"))   # save undo info immediately
+json.dump({"original": original, "created_categories": created}, open(undo_path, "w", encoding="utf-8"))   # save undo info immediately
 cats = categories()
 tagid = {}
 for c in CATS:
@@ -82,6 +84,6 @@ for n, r in enumerate(rows, 1):
     ids = sorted(set(current.get(tid, [])) | {tagid[w] for w in wanted(r)})
     lexapi.call("PATCH", "/track", {"id": int(tid), "edits": {"tags": ids}})
     if n % 1000 == 0: print(n, "tagged", flush=True)
-    if n % 200 == 0: json.dump({"original": original, "created_categories": created}, open(undo_path, "w"))
-json.dump({"original": original, "created_categories": created}, open(undo_path, "w"))
+    if n % 200 == 0: json.dump({"original": original, "created_categories": created}, open(undo_path, "w", encoding="utf-8"))
+json.dump({"original": original, "created_categories": created}, open(undo_path, "w", encoding="utf-8"))
 print(f"tagged {len(rows)} tracks. Undo any time with: apply_tags.py --undo")

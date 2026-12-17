@@ -1,0 +1,298 @@
+{
+ "_about": "Preset styles for open-format DJs. Order matters: the first style whose keywords match the track's genre text wins, so specific styles come before broad ones. 'decade' = split this style into decade playlists by default.",
+ "styles": [
+  {
+   "name": "Christmas & Holiday",
+   "decade": false,
+   "keywords": [
+    "christmas",
+    "xmas",
+    "holiday",
+    "festive"
+   ]
+  },
+  {
+   "name": "Acapellas & DJ Tools",
+   "decade": false,
+   "keywords": [
+    "acapella",
+    "acappella",
+    "a cappella",
+    "dj tool",
+    "tools",
+    "intro",
+    "transition",
+    "sample pack"
+   ]
+  },
+  {
+   "name": "Afrobeats & Amapiano",
+   "decade": false,
+   "keywords": [
+    "afrobeat",
+    "afrobeats",
+    "amapiano",
+    "afro pop",
+    "afropop",
+    "afroswing",
+    "naija"
+   ]
+  },
+  {
+   "name": "Reggae & Dancehall",
+   "decade": false,
+   "keywords": [
+    "reggae",
+    "dancehall",
+    "ragga",
+    "dub",
+    "soca",
+    "calypso"
+   ]
+  },
+  {
+   "name": "Latin & Reggaeton",
+   "decade": false,
+   "keywords": [
+    "latin",
+    "reggaeton",
+    "salsa",
+    "bachata",
+    "cumbia",
+    "merengue",
+    "urbano",
+    "latino",
+    "regional mexican",
+    "corrido",
+    "banda",
+    "tropical"
+   ]
+  },
+  {
+   "name": "Country",
+   "decade": false,
+   "keywords": [
+    "country",
+    "bluegrass",
+    "americana",
+    "honky"
+   ]
+  },
+  {
+   "name": "Blues & Jazz",
+   "decade": false,
+   "keywords": [
+    "blues",
+    "jazz",
+    "swing",
+    "big band",
+    "bossa"
+   ]
+  },
+  {
+   "name": "Soundtracks",
+   "decade": false,
+   "keywords": [
+    "soundtrack",
+    "score",
+    "musical",
+    "film",
+    "movie",
+    "disney"
+   ]
+  },
+  {
+   "name": "Lounge & Chill",
+   "decade": false,
+   "keywords": [
+    "lounge",
+    "chill",
+    "downtempo",
+    "ambient",
+    "easy listening",
+    "trip hop"
+   ]
+  },
+  {
+   "name": "Techno & Trance",
+   "decade": false,
+   "keywords": [
+    "techno",
+    "trance",
+    "hardstyle",
+    "hard dance"
+   ]
+  },
+  {
+   "name": "House - Deep & Soulful",
+   "decade": false,
+   "keywords": [
+    "deep house",
+    "soulful house",
+    "jackin",
+    "lounge house"
+   ]
+  },
+  {
+   "name": "House - Tech & Minimal",
+   "decade": false,
+   "keywords": [
+    "tech house",
+    "minimal",
+    "techhouse",
+    "minimal house"
+   ]
+  },
+  {
+   "name": "House - Afro & Organic",
+   "decade": false,
+   "keywords": [
+    "afro house",
+    "afrohouse",
+    "organic house",
+    "tribal house",
+    "latin house"
+   ]
+  },
+  {
+   "name": "House - Progressive & Melodic",
+   "decade": false,
+   "keywords": [
+    "progressive house",
+    "melodic house",
+    "melodic techno",
+    "indie dance",
+    "anjuna"
+   ]
+  },
+  {
+   "name": "House - Electro & Big Room",
+   "decade": false,
+   "keywords": [
+    "electro house",
+    "big room",
+    "bigroom",
+    "future house",
+    "bass house",
+    "edm house"
+   ]
+  },
+  {
+   "name": "House - Funky, Classic & Disco",
+   "decade": false,
+   "keywords": [
+    "funky house",
+    "disco house",
+    "classic house",
+    "french house",
+    "nu disco",
+    "nu-disco",
+    "chicago house",
+    "garage house"
+   ]
+  },
+  {
+   "name": "House - General",
+   "decade": false,
+   "keywords": [
+    "house",
+    "garage",
+    "uk garage",
+    "ukg"
+   ]
+  },
+  {
+   "name": "Bass, Dubstep & D&B",
+   "decade": false,
+   "keywords": [
+    "dubstep",
+    "drum & bass",
+    "drum and bass",
+    "dnb",
+    "d&b",
+    "jungle",
+    "bass",
+    "riddim",
+    "trap edm"
+   ]
+  },
+  {
+   "name": "Hip Hop & R&B",
+   "decade": true,
+   "keywords": [
+    "hip hop",
+    "hip-hop",
+    "hiphop",
+    "rap",
+    "r&b",
+    "rnb",
+    "r and b",
+    "urban",
+    "trap",
+    "grime",
+    "drill",
+    "new jack"
+   ]
+  },
+  {
+   "name": "Disco, Funk & Soul",
+   "decade": true,
+   "keywords": [
+    "disco",
+    "funk",
+    "soul",
+    "motown",
+    "boogie",
+    "northern soul",
+    "philly"
+   ]
+  },
+  {
+   "name": "Rock & Alternative",
+   "decade": true,
+   "keywords": [
+    "rock",
+    "alternative",
+    "indie",
+    "punk",
+    "metal",
+    "grunge",
+    "new wave",
+    "emo",
+    "post-punk",
+    "britpop",
+    "shoegaze"
+   ]
+  },
+  {
+   "name": "Pop",
+   "decade": true,
+   "keywords": [
+    "pop",
+    "teen pop",
+    "synthpop",
+    "synth-pop",
+    "europop",
+    "j-pop",
+    "k-pop",
+    "singer/songwriter",
+    "top 40",
+    "chart"
+   ]
+  },
+  {
+   "name": "Dance & Electronic",
+   "decade": false,
+   "keywords": [
+    "dance",
+    "electronic",
+    "electronica",
+    "edm",
+    "electro",
+    "club",
+    "eurodance",
+    "rave"
+   ]
+  }
+ ]
+}

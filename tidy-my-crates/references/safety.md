@@ -6,6 +6,7 @@
 | `classify.py` | `tidy-work/` files only | `tidy-work/proposals.csv` etc. | delete the files |
 | `apply_tags.py --apply` | tracks' tags | Lexicon: new tag categories "Tidy Style / Decade / Version / Check"; adds those tags to tracks | `--undo` restores each track's original tag list (saved in `undo-tags.json`) and deletes the Tidy categories |
 | `build_playlists.py --apply` | proposals | Lexicon: a new folder "Tidy Genres" with sub-folders and playlists | `--undo` deletes exactly the ids saved in `undo-playlists.json` |
+| `disco_crate.py --apply` | `library.json`, bitrates, hit list | Lexicon: a new folder "Ultimate Disco" with playlists | `--undo` deletes exactly the ids saved in `undo-disco.json` |
 
 Never touched: audio files, file tags (ID3/genre), the DJ's existing playlists/folders/tags/cue points, Serato/Rekordbox data.
 

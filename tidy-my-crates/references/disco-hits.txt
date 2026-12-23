@@ -1,0 +1,394 @@
+# artist | title | original release year.  ";" separates alternative spellings. Year here beats the file's year tag (reissues are often wrong).
+# --- 70s ---
+ABBA|Dancing Queen|1976
+ABBA|Gimme! Gimme! Gimme!;Gimme Gimme Gimme A Man After Midnight|1979
+ABBA|Voulez-Vous|1979
+A Taste of Honey|Boogie Oogie Oogie|1978
+Alicia Bridges|I Love the Nightlife;I Love the Nightlife Disco Round|1978
+Amii Stewart|Knock on Wood|1979
+Andrea True Connection|More, More, More;More More More Pt 1|1976
+Anita Ward|Ring My Bell|1979
+Baccara|Yes Sir, I Can Boogie|1977
+Barry White|You're the First, the Last, My Everything;You're the First, My Last, My Everything|1974
+Barry White|Can't Get Enough of Your Love, Babe;Can't Get Enough of Your Love|1974
+Barry White|It's Ecstasy When You Lay Down Next to Me|1977
+Bee Gees|Stayin' Alive|1977
+Bee Gees|Night Fever|1977
+Bee Gees|You Should Be Dancing|1976
+Bee Gees|Jive Talkin'|1975
+Bee Gees|More Than a Woman|1977
+Bee Gees|Tragedy|1979
+Blondie|Heart of Glass|1978
+Boney M|Daddy Cool|1976
+Boney M|Rasputin|1978
+Boney M|Ma Baker|1977
+Boney M|Sunny|1976
+Brass Construction|Movin'|1975
+Candi Staton|Young Hearts Run Free|1976
+Carl Bean|I Was Born This Way|1977
+Carl Douglas|Kung Fu Fighting|1974
+Carrie Lucas|Dance With You|1979
+Cerrone|Supernature|1977
+Cerrone|Love in C Minor|1976
+Cheryl Lynn|Got to Be Real|1978
+Chic|Le Freak|1978
+Chic|Good Times|1979
+Chic|Everybody Dance|1977
+Chic|I Want Your Love|1978
+Chic|Dance, Dance, Dance;Dance Dance Dance Yowsah Yowsah Yowsah|1977
+Chic|My Forbidden Lover|1979
+Chaka Khan|I'm Every Woman|1978
+Cher|Take Me Home|1979
+Cheryl Lynn|Star Love|1978
+Claudja Barry|Boogie Woogie Dancin' Shoes|1978
+Crown Heights Affair|Dreaming a Dream|1975
+Dan Hartman|Instant Replay|1978
+Dan Hartman|Relight My Fire;Vertigo Relight My Fire|1979
+Diana Ross|Love Hangover|1976
+Diana Ross|The Boss|1979
+Donna Summer|I Feel Love|1977
+Donna Summer|Hot Stuff|1979
+Donna Summer|Bad Girls|1979
+Donna Summer|Last Dance|1978
+Donna Summer|Love to Love You Baby|1975
+Donna Summer|MacArthur Park|1978
+Donna Summer|On the Radio|1979
+Donna Summer;Barbra Streisand|No More Tears;No More Tears Enough Is Enough;Enough Is Enough|1979
+Donna Summer|Dim All the Lights|1979
+Double Exposure|Ten Percent|1976
+Double Exposure|My Love Is Free|1976
+Earth, Wind & Fire|September|1978
+Earth, Wind & Fire|Boogie Wonderland|1979
+Earth, Wind & Fire|Fantasy|1977
+Earth, Wind & Fire|Shining Star|1975
+Edwin Starr|Contact|1978
+Edwin Starr|H.A.P.P.Y. Radio;Happy Radio|1979
+Emotions|Best of My Love|1977
+Evelyn Champagne King;Evelyn King|Shame|1977
+Fatback Band;Fatback|Do the Bus Stop;Are You Ready Do the Bus Stop|1975
+First Choice|Let No Man Put Asunder|1977
+First Choice|Doctor Love;Dr Love|1977
+First Choice|Armed and Extremely Dangerous|1973
+Frankie Valli|Grease|1978
+Four Seasons|December, 1963;December 1963 Oh What a Night;Oh What a Night|1975
+Funkadelic|One Nation Under a Groove|1978
+Parliament|Flash Light|1977
+GQ|Disco Nights;Disco Nights Rock Freak|1979
+Gary's Gang|Keep On Dancin'|1978
+Gene Chandler|Get Down|1978
+George McCrae|Rock Your Baby|1974
+Gibson Brothers|Cuba|1979
+Gibson Brothers|Que Sera Mi Vida;Que Sera Mi Vida If You Should Go|1979
+Gladys Knight|Bourgie Bourgie|1980
+Gloria Gaynor|I Will Survive|1978
+Gloria Gaynor|Never Can Say Goodbye|1974
+Gloria Gaynor|Let Me Know;Let Me Know I Have a Right|1979
+Harold Melvin|Bad Luck|1975
+Harold Melvin|Don't Leave Me This Way|1975
+Harold Melvin|The Love I Lost|1973
+Heatwave|Boogie Nights|1976
+Heatwave|The Groove Line|1978
+Hot Chocolate|You Sexy Thing|1975
+Hot Chocolate|Every 1's a Winner;Everyone's a Winner|1978
+Hues Corporation|Rock the Boat|1973
+Inner Life|I'm Caught Up;I'm Caught Up In a One Night Love Affair|1979
+Instant Funk|I Got My Mind Made Up;I Got My Mind Made Up You Can Get It Girl|1978
+Jackie Moore|This Time Baby|1979
+Jacksons|Shake Your Body;Shake Your Body Down to the Ground|1978
+Jacksons|Blame It on the Boogie|1978
+Mick Jackson|Blame It on the Boogie|1978
+Jackson 5|Dancing Machine|1973
+James Brown|Get Up Offa That Thing|1976
+Joe Tex|Ain't Gonna Bump No More;Ain't Gonna Bump No More With No Big Fat Woman|1977
+Johnnie Taylor|Disco Lady|1976
+Kool & The Gang|Ladies Night|1979
+Kool & The Gang|Jungle Boogie|1973
+Kool & The Gang|Hollywood Swinging|1974
+Kool & The Gang|Open Sesame|1976
+KC Sunshine Band|Get Down Tonight|1975
+KC Sunshine Band|That's the Way;That's the Way I Like It|1975
+KC Sunshine Band|Shake Your Booty;Shake Shake Shake Shake Your Booty|1976
+KC Sunshine Band|I'm Your Boogie Man|1976
+KC Sunshine Band|Boogie Shoes|1975
+KC Sunshine Band|Keep It Comin' Love|1976
+LaBelle|Lady Marmalade|1974
+Leif Garrett|I Was Made for Dancin'|1978
+Leo Sayer|You Make Me Feel Like Dancing|1976
+Lipps Inc|Funkytown|1979
+Lipps Inc|Funky Town|1979
+Loleatta Holloway|Love Sensation|1980
+Loleatta Holloway|Hit and Run|1977
+Love Unlimited Orchestra|Love's Theme|1973
+MFSB|Love Is the Message|1973
+MFSB|TSOP;TSOP The Sound of Philadelphia;The Sound of Philadelphia|1974
+Machine|There But for the Grace of God Go I;There But for the Grace of God|1979
+Manu Dibango|Soul Makossa|1972
+Marvin Gaye|Got to Give It Up|1977
+Maxine Nightingale|Right Back Where We Started From|1975
+McFadden Whitehead|Ain't No Stoppin' Us Now|1979
+Melba Moore|You Stepped Into My Life|1978
+Melba Moore|This Is It|1976
+Michael Jackson|Don't Stop 'Til You Get Enough;Don't Stop Till You Get Enough|1979
+Michael Jackson|Rock With You|1979
+Michael Jackson|Off the Wall|1979
+Michael Jackson|Get on the Floor|1979
+Michael Zager|Let's All Chant|1977
+Musique|In the Bush|1978
+Musique|Keep On Jumpin'|1978
+O'Jays|Love Train|1972
+O'Jays|I Love Music|1975
+O'Jays|For the Love of Money|1973
+Odyssey|Native New Yorker|1977
+Ohio Players|Love Rollercoaster|1975
+Ohio Players|Fire|1974
+Patrice Rushen|Haven't You Heard|1979
+Patrick Hernandez|Born to Be Alive|1979
+Patti Jo|Make Me Believe in You|1973
+Peaches Herb|Shake Your Groove Thing|1978
+Peter Brown|Do Ya Wanna Get Funky With Me;Do You Wanna Get Funky With Me|1977
+Players Association|Turn the Music Up|1979
+Raydio|Jack and Jill|1978
+Ritchie Family|The Best Disco in Town|1976
+Rick James|You and I|1978
+Rod Stewart|Da Ya Think I'm Sexy;Do Ya Think I'm Sexy|1978
+Rolling Stones|Miss You|1978
+Rose Royce|Car Wash|1976
+Rose Royce|Is It Love You're After|1979
+Rufus|Do You Love What You Feel|1979
+Salsoul Orchestra|You're Just the Right Size|1976
+Salsoul Orchestra|Ooh I Love It;Ooh I Love It Love Break;Love Break|1982
+Santa Esmeralda|Don't Let Me Be Misunderstood|1977
+Shalamar|The Second Time Around;Second Time Around|1979
+Shalamar|Take That to the Bank|1978
+Silver Convention|Fly, Robin, Fly|1975
+Silver Convention|Get Up and Boogie;Get Up and Boogie That's Right|1976
+Sister Sledge|We Are Family|1979
+Sister Sledge|He's the Greatest Dancer|1979
+Sister Sledge|Lost in Music|1979
+Sister Sledge|Thinking of You|1979
+Slave|Slide|1977
+Space|Magic Fly|1977
+Stevie Wonder|Superstition|1972
+Stevie Wonder|Sir Duke|1976
+Stevie Wonder|I Wish|1976
+Sylvester|You Make Me Feel;You Make Me Feel Mighty Real|1978
+Sylvester|Dance Disco Heat;Dance|1978
+T-Connection|Do What You Wanna Do|1977
+Tavares|Heaven Must Be Missing an Angel|1976
+Tavares|Don't Take Away the Music|1976
+Tavares|It Only Takes a Minute|1975
+Tavares|More Than a Woman|1977
+Taana Gardner|Work That Body|1979
+Teddy Pendergrass|You Can't Hide From Yourself|1977
+Thelma Houston|Don't Leave Me This Way|1976
+Tina Charles|I Love to Love|1976
+Trammps|Disco Inferno|1976
+Trammps|Hold Back the Night|1975
+Van McCoy|The Hustle|1975
+Vicki Sue Robinson|Turn the Beat Around|1976
+Village People|Y.M.C.A.;YMCA|1978
+Village People|Macho Man|1978
+Village People|In the Navy|1979
+Village People|Go West|1979
+Voyage|Souvenirs|1978
+Walter Murphy|A Fifth of Beethoven|1976
+War|Low Rider|1975
+Wild Cherry|Play That Funky Music|1976
+Yvonne Elliman|If I Can't Have You|1977
+# --- 80s ---
+ABBA|Lay All Your Love on Me|1980
+Aneka|Japanese Boy|1981
+Aretha Franklin|Jump to It|1982
+Aretha Franklin|Freeway of Love|1985
+Aurra|Make Up Your Mind|1981
+Azoto|San Salvador|1980
+B.B. & Q. Band;BB Q Band;Brooklyn Bronx Queens|On the Beat|1981
+Carly Simon|Why|1982
+Cameo|Word Up|1986
+Central Line|Walking Into Sunshine|1981
+Change|A Lover's Holiday|1980
+Change|The Glow of Love|1980
+Change|Searching|1980
+Chaka Khan|I Feel for You|1984
+Chaka Khan;Rufus|Ain't Nobody|1983
+Cheryl Lynn|Encore|1983
+Coffee|Casanova|1980
+Commodores|Lady;Lady You Bring Me Up|1981
+Conway Brothers|Turn It Up|1985
+D Train;D-Train|You're the One for Me|1981
+D Train;D-Train|Keep On|1982
+Dazz Band|Let It Whip|1982
+Delegation|Heartache No 9|1979
+Dayton|The Sound of Music|1983
+Deniece Williams|Let's Hear It for the Boy|1984
+Deodato|Keep On Movin'|1981
+Diana Ross|Upside Down|1980
+Diana Ross|I'm Coming Out|1980
+Diana Ross|My Old Piano|1980
+Dinosaur L|Go Bang;Go Bang No 5|1982
+Donna Summer|She Works Hard for the Money|1983
+Donna Summer|State of Independence|1982
+Donna Summer|This Time I Know It's for Real|1989
+Earth, Wind & Fire|Let's Groove|1981
+Eddy Grant|Living on the Front Line|1979
+Eddy Grant|Time Warp|1982
+Evelyn Champagne King;Evelyn King|Love Come Down|1982
+Evelyn Champagne King;Evelyn King|I'm in Love|1981
+Fern Kinney|Together We Are Beautiful|1979
+Fonda Rae|Over Like a Fat Rat|1982
+Fonzi Thornton|Beverly|1983
+Forrest|Rock the Boat|1982
+Freeez|Southern Freeez|1981
+Freeez|I.O.U.;IOU|1983
+Funk Masters|It's Over|1983
+Fun Fun|Colour My Love|1984
+Gap Band|Oops Up Side Your Head;Oops Upside Your Head;I Don't Believe You Want to Get Up and Dance|1979
+Gap Band|Burn Rubber on Me;Burn Rubber on Me Why You Wanna Hurt Me;Burn Rubber|1980
+Gap Band|You Dropped a Bomb on Me|1982
+Gap Band|Outstanding|1982
+Gap Band|Early in the Morning|1982
+Geraldine Hunt|Can't Fake the Feeling|1980
+George Benson|Give Me the Night|1980
+George Benson|Turn Your Love Around|1981
+George Benson|Love X Love;Love Times Love|1980
+George Clinton|Atomic Dog|1982
+Gino Soccio|Try It Out|1981
+Gino Soccio|Dancer|1979
+Gloria Estefan;Miami Sound Machine|Conga|1985
+Gloria Gaynor|I Am What I Am|1983
+Grace Jones|Pull Up to the Bumper|1981
+Grace Jones|Slave to the Rhythm|1985
+Gwen Guthrie|Ain't Nothin' Goin' On But the Rent|1986
+Gwen McCrae|Funky Sensation|1981
+Gwen McCrae|Keep the Fire Burning|1982
+Harold Faltermeyer|Axel F|1984
+Hazell Dean|Searchin';Searchin' I Gotta Find a Man|1983
+Herbie Hancock|Rockit|1983
+Imagination|Just an Illusion|1982
+Imagination|Body Talk|1981
+Imagination|Music and Lights|1982
+Imagination|Flashback|1981
+Indeep|Last Night a DJ Saved My Life|1982
+Inner Life|Ain't No Mountain High Enough|1981
+Inner Life|Moment of My Life|1982
+Irene Cara|Flashdance;Flashdance What a Feeling;What a Feeling|1983
+Irene Cara|Fame|1980
+Jacksons|Can You Feel It|1980
+Jacksons|Walk Right Now|1980
+Jermaine Jackson|Let's Get Serious|1980
+Jocelyn Brown|Somebody Else's Guy|1984
+Junior|Mama Used to Say|1981
+Karen Young|Hot Shot|1978
+Kano|I'm Ready|1980
+Kelly Marie|Feels Like I'm in Love|1980
+Keni Burke|Risin' to the Top|1982
+Kleeer|Get Tough|1981
+Komiko|Feel Alright|1982
+Kool & The Gang|Celebration|1980
+Kool & The Gang|Get Down on It|1981
+Kool & The Gang|Fresh|1984
+Kool & The Gang|Steppin' Out|1981
+Laura Branigan|Gloria|1982
+Laura Branigan|Self Control|1984
+Lakeside|Fantastic Voyage|1980
+Laid Back|White Horse|1983
+Linda Clifford|Runaway Love|1978
+Linda Clifford|If My Friends Could See Me Now|1978
+Lisa Stansfield|All Around the World|1989
+Liquid Liquid|Cavern|1983
+Loose Joints|Is It All Over My Face|1980
+Luther Vandross|Never Too Much|1981
+Madonna|Holiday|1983
+Madonna|Into the Groove|1985
+Madonna|Everybody|1982
+Man Parrish|Hip Hop, Be Bop;Hip Hop Be Bop Don't Stop|1982
+Man 2 Man|Male Stripper|1986
+Mary Jane Girls|All Night Long|1983
+Mary Jane Girls|In My House|1985
+Miquel Brown|So Many Men, So Little Time|1983
+Michael Jackson|Billie Jean|1982
+Michael Jackson|Wanna Be Startin' Somethin'|1982
+Michael Jackson|P.Y.T.;PYT;P.Y.T. Pretty Young Thing|1982
+Michael Jackson|Thriller|1982
+Midnight Star|Midas Touch|1986
+Modern Romance|Everybody Salsa|1981
+Mtume|Juicy Fruit|1983
+Narada Michael Walden|I Shoulda Loved Ya|1979
+Narada Michael Walden|Divine Emotions|1988
+Oliver Cheatham|Get Down Saturday Night|1983
+Odyssey|Use It Up and Wear It Out|1980
+Odyssey|Inside Out|1982
+Odyssey|Going Back to My Roots|1981
+Ottawan|D.I.S.C.O.;DISCO|1979
+Ottawan|Hands Up;Hands Up Give Me Your Heart|1981
+Patrice Rushen|Forget Me Nots|1982
+Patrick Cowley|Menergy|1981
+Peech Boys|Don't Make Me Wait|1982
+Pointer Sisters|I'm So Excited|1982
+Pointer Sisters|Jump;Jump For My Love|1983
+Pointer Sisters|Automatic|1983
+Prince|Kiss|1986
+Prince|I Wanna Be Your Lover|1979
+Prince|1999|1982
+Quincy Jones|Ai No Corrida|1981
+Quincy Jones|Razzamatazz|1981
+Raw Silk|Do It to the Music|1982
+Ray Parker Jr;Raydio|A Woman Needs Love|1981
+Ray Parker Jr;Raydio|It's Time to Party Now|1980
+Rick James|Super Freak|1981
+Rick James|Give It to Me Baby|1981
+Rockers Revenge|Walking on Sunshine|1982
+Rah Band|Clouds Across the Moon|1985
+S.O.S. Band;SOS Band|Take Your Time;Take Your Time Do It Right|1980
+S.O.S. Band;SOS Band|Just Be Good to Me|1983
+S.O.S. Band;SOS Band|The Finest|1986
+Shalamar|A Night to Remember|1982
+Shalamar|I Can Make You Feel Good|1982
+Shalamar|There It Is|1982
+Shalamar|Make That Move|1980
+Shakatak|Night Birds|1982
+Shannon|Let the Music Play|1983
+Shannon|Give Me Tonight|1984
+Sharon Redd|Can You Handle It|1980
+Sharon Redd|Beat the Street|1982
+Sharon Redd|Never Give You Up|1982
+Sheila E|The Glamorous Life|1984
+Sheila;B. Devotion|Spacer|1979
+Sinnamon|Thanks to You|1982
+Skyy|Call Me|1981
+Skyy|Here's to You|1980
+Stacy Lattisaw|Jump to the Beat|1980
+Stacy Lattisaw|Dynamite|1980
+Stephanie Mills|Never Knew Love Like This Before|1980
+Stephanie Mills|Put Your Body in It|1979
+Stevie Wonder|Do I Do|1982
+Stevie Wonder|Part-Time Lover|1985
+Surface|Falling in Love|1983
+Sylvester|Do Ya Wanna Funk;Do You Wanna Funk|1982
+Taana Gardner|Heartbeat|1981
+Tantra|Hills of Katmandu|1979
+Teena Marie|I Need Your Lovin'|1980
+Teena Marie|Behind the Groove|1980
+Teena Marie|Square Biz|1981
+Tom Browne|Funkin' for Jamaica;Funkin' for Jamaica N.Y.|1980
+Tom Tom Club|Genius of Love|1981
+Third World|Now That We Found Love;Now That We've Found Love|1978
+Unique|What I Got Is What You Need|1983
+Unlimited Touch|I Hear Music in the Streets|1980
+Vaughan Mason|Bounce, Rock, Skate, Roll|1979
+Viola Wills|Gonna Get Along Without You Now|1979
+Visage|Fade to Grey|1980
+Vicky D|This Beat Is Mine|1981
+Weather Girls|It's Raining Men|1982
+Weeks & Co|Rock Your World|1981
+Whispers|And the Beat Goes On|1979
+Whispers|It's a Love Thing|1980
+Whispers|Rock Steady|1987
+Whitney Houston|I Wanna Dance With Somebody;I Wanna Dance With Somebody Who Loves Me|1987
+Whitney Houston|How Will I Know|1985
+Womack & Womack|Teardrops|1988
+Yarbrough & Peoples|Don't Stop the Music|1980
+Yazoo;Yaz|Don't Go|1982
+Yazoo;Yaz|Situation|1982
+Young & Company|I Like;I Like What You're Doing to Me|1980
+Zapp|More Bounce to the Ounce|1980

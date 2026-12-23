@@ -54,6 +54,11 @@ Mention the "Needs sorting" list: that is their to-do for the leftovers, and the
 - Serato/Rekordbox/Traktor export is done by the DJ in Lexicon (Lexicon's own sync/export button). You cannot do it. Tip: export a few playlists first and check them in the DJ software; quit the DJ software and keep drives plugged in while exporting; Lexicon may rewrite crates it syncs, so keep the backup from step 0.
 - Offer a follow-up: add tracks that are on the drives but not in Lexicon at all (look for audio files missing from the library, then import via the API `POST /v1/tracks`), as a second pass with the same safety steps.
 
+## Extra: "Ultimate Disco" folder
+When the DJ asks for a disco folder: back up (step 0), run `survey.py`, then `disco_crate.py` (dry run). It finds the 70s/80s hits in `references/disco-hits.txt`, picks one best version of each (quantized, then intro, then extended, then original) and writes `disco-picks.csv`, `disco-review.csv` and `disco-missing.txt` to `tidy-work/`.
+Check the picks yourself, look through the review file for real hits, and add those to `tidy-work/disco-hits-extra.txt` (`artist|title|year`). Look in the library for "missing" hits spelled differently. Re-run, show the DJ the list, and only after a yes run `--apply`. Undo: `disco_crate.py --undo`.
+It can only see "quantized" or "intro" when the title or file name says so.
+
 ## Rules you never break
 - No writing before a backup is confirmed and a dry run is shown.
 - Never delete tracks, move/rename files, or edit/delete the DJ's own playlists or tags.
